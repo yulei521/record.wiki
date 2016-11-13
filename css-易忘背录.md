@@ -1,0 +1,28 @@
+### 1.行内块与文字
+如果一个行内块即inline-block的形式，后面是一行文字，最常见的是图片+文字的形式；
+如果想要使得块与文字垂直对齐，可以让块元素使用vertical-align:middle,行内元素line-height等于height。
+
+### 2.浮动的子div如何撑开父元素
+有的时候父元素是个块，子div如果设置成float（绝对定位时），会脱离原来的文档流，如果父元素没有设置具体的高与宽，那么父元素就包含不了子元素，可以这样：
+
+* 父元素使用overflow：hidden，zoom：1(不缩放，大小是原来的大小)
+* 父元素也设置成float形式，可能还需要设置父元素的宽度
+* 父元素下添加一个子元素，增加样式clear:both;
+
+参卡地址：http://www.cnblogs.com/suntop/archive/2010/09/16/1828052.html
+
+### 3.position绝对定位会改变元素的大小
+对元素使用绝对定位时，会改变元素的大小，主要还是对于块元素；此时如果想要块元素填充满父元素，设置宽度100%，高度100%即可。
+
+### 4.nth-child 常见用法
+首先说明，所有的主流浏览器都支持nth-child用法，除了IE8。nth-child默认从1开始，即nth-child(1)
+
+* :nth-child(2)  表示选取第几个标签
+* :nth-child(n+2)  表示选取大于等于2的标签
+* :nth-child(-n+2) 表示选取小于等于2的标签
+* :nth-child(2n)   表示选取偶数标签，或者even
+* :nth-child(2n-1) 表示选取奇数标签，或者odd
+
+参考地址：http://www.daqianduan.com/3737.html
+
+### 5.多个元素，有float，div，span，如何垂直居中？
