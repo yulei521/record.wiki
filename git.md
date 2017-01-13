@@ -4,7 +4,8 @@ git clone 地址(github项目地址)
 在每次本地工作完成后，都会做一个git commit操作来保存当前工作到本地的repo(仓库)，此时会产生一个commit -id，这是唯一标识一个版本的序列号。在使用git push后，这个序列号还会同步到远程repo。
 
 ### rebase和merge区别
-+ 使用merge命令合并分支，解决完冲突后，执行git add \. 和git commit -m'fix conflict'。这时候会产生一个commit
+都是可以合并分支。
++ 使用merge命令合并分支，解决完冲突后，执行git add \. 和git commit -m'fix conflict'。这时候会产生一个commit(只有在解决完冲突才会自动产生一个commit，如果想在没有冲突的情况下也自动生成一个commit，记录此次合并可以用：git merge --no-ff)
 + 使用rebase命令合并分支，解决完冲突，执行git add \. 和git rebase --continue，不会产生额外的commit。这样的好处是‘干净’，分支上不会有无意义的解决分支的commit。
 
 ### 分支操作
@@ -21,9 +22,7 @@ git clone 地址(github项目地址)
 合并分支     git rebase origin/master (合并master分支)
 
 ### git pull
-git pull 是　git fetch + git merge FETCH_HEAD 的缩写。所以，默认情况下，git pull就是先fetch，然后执行merge 操作，如果加–rebase 参数，就是使用git rebase 代替git merge。
-
-如果是git pull --rebase，就是以rebase的方式合并分支，默认为merge。
+git pull 是　git fetch + git merge FETCH_HEAD 的缩写。所以，默认情况下，git pull就是先fetch，然后执行merge 操作，如果加–rebase 参数，就是使用git rebase 代替git merge。比如git pull --rebase，就是以rebase的方式合并分支。
 
 ### FETCH_HEAD
 FETCH_HEAD指的是: 某个branch在服务器上的最新状态'。 每一个执行过fetch操作的项目'都会存在一个FETCH_HEAD列表, 这个列表保存在 .git/FETCH_HEAD 文件中, 其中每一行对应于远程服务器的一个分支。 当前分支指向的FETCH_HEAD, 就是这个文件第一行对应的那个分支。
