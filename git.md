@@ -1,5 +1,5 @@
 ### 从github克隆代码
-git clone 地址(github项目地址)，从远程服务器获取代码，origin就是远程服务器(remote)的一个名字
+git clone 地址(github项目地址)，从远程服务器获取代码，origin(默认的)就是远程服务器(remote)的一个名字
 ### commit -id
 在每次本地工作完成后，都会做一个git commit操作来保存当前工作到本地的repo(仓库)，此时会产生一个commit -id，这是唯一标识一个版本的序列号。在使用git push后，这个序列号还会同步到远程repo。
 
