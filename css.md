@@ -23,7 +23,8 @@
 * :nth-child(2n)   表示选取偶数标签，或者even
 * :nth-child(2n-1) 表示选取奇数标签，或者odd
 
-参考地址：http://www.daqianduan.com/3737.html
-
 ### 5.多个元素，有float，div，span，如何垂直居中？
 可以对多个元素的父元素使用绝对定位，然后垂直居中。（具体例子还没有试过）
+
+### 参考资料
++ [http://www.daqianduan.com/3737.html](http://www.daqianduan.com/3737.html)
