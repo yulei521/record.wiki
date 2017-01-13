@@ -1,7 +1,9 @@
 ### 从github克隆代码
 git clone 地址(github项目地址)
 ### commit -id
-在每次本地工作完成后，都会做一个git commit操作来保存当前工作到本地的repo，此时会产生一个commit -id，这是唯一标识一个版本的序列号。在使用git push后，这个序列号还会同步到远程repo。
+在每次本地工作完成后，都会做一个git commit操作来保存当前工作到本地的repo(仓库)，此时会产生一个commit -id，这是唯一标识一个版本的序列号。在使用git push后，这个序列号还会同步到远程repo。
+### rebase和merge区别
+
 ### 分支操作
 创建分支     git branch yulei(分支名)
        
