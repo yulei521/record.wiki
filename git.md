@@ -4,7 +4,8 @@ git clone 地址(github项目地址)
 在每次本地工作完成后，都会做一个git commit操作来保存当前工作到本地的repo(仓库)，此时会产生一个commit -id，这是唯一标识一个版本的序列号。在使用git push后，这个序列号还会同步到远程repo。
 
 ### rebase和merge区别
-
++ 使用merge命令合并分支，解决完冲突后，执行git add \. 和git commit -m'fix conflict'。这时候会产生一个commit
++ 使用rebase命令合并分支，解决完冲突，执行git add \. 和git rebase --continue，不会产生额外的commit。这样的好处是‘干净’，分支上不会有无意义的解决分支的commit。
 
 ### 分支操作
 创建分支     git branch yulei(分支名)
