@@ -9,7 +9,7 @@
 * 父元素也设置成float形式，可能还需要设置父元素的宽度
 * 父元素下添加一个子元素，增加样式clear:both;
 
-参卡地址：[http://www.cnblogs.com/suntop/archive/2010/09/16/1828052.html](http://www.cnblogs.com/suntop/archive/2010/09/16/1828052.html)
+参考地址：[http://www.cnblogs.com/suntop/archive/2010/09/16/1828052.html](http://www.cnblogs.com/suntop/archive/2010/09/16/1828052.html)
 
 ### 3.position绝对定位会改变元素的大小
 对元素使用绝对定位时，会改变元素的大小，主要还是对于块元素；此时如果想要块元素填充满父元素，设置宽度100%，高度100%即可。
