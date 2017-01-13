@@ -8,3 +8,7 @@ git clone 地址(github项目地址)
 切换分支     git checkout yulei   (切换到yulei分支)
 
 推送分支     git push origin yulei  (推送yulei分支代码到origin)
+
+获取分支     git fetch origin master (获取master分支)
+
+合并分支     git rebase origin/master (合并master分支)
