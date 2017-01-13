@@ -12,3 +12,6 @@ git clone 地址(github项目地址)
 获取分支     git fetch origin master (获取master分支)
 
 合并分支     git rebase origin/master (合并master分支)
+
+### 2、git pull
+git pull是git fetch和git rebase缩写
