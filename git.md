@@ -20,8 +20,6 @@ git clone 地址(github项目地址)
 ### git pull
 git pull 是　git fetch + git merge FETCH_HEAD 的缩写。所以，默认情况下，git pull就是先fetch，然后执行merge 操作，如果加–rebase 参数，就是使用git rebase 代替git merge。
 
-引用自:[http://blog.isming.me/2014/09/26/git-rebase-merge/](http://blog.isming.me/2014/09/26/git-rebase-merge/)
-
 ### FETCH_HEAD
 FETCH_HEAD指的是: 某个branch在服务器上的最新状态'。 每一个执行过fetch操作的项目'都会存在一个FETCH_HEAD列表, 这个列表保存在 .git/FETCH_HEAD 文件中, 其中每一行对应于远程服务器的一个分支。 当前分支指向的FETCH_HEAD, 就是这个文件第一行对应的那个分支。
 
@@ -34,3 +32,8 @@ FETCH_HEAD指的是: 某个branch在服务器上的最新状态'。 每一个执
 + 首先执行上面的fetch操作
 + 使用远程branch1分支在本地创建branch2(但不会切换到该分支), 如果本地不存在branch2分支, 则会自动创建一个新的branch2分支, 如果本地存在branch2分支, 并且是`fast forward', 则自动合并两个分支, 否则, 会阻止以上操作
 + git fetch origin  :branch2 等价于： git fetch origin master:branch2
+
+### 参考资料
++ [http://www.cnblogs.com/xueweihan/p/5743327.html](http://www.cnblogs.com/xueweihan/p/5743327.html)
++ [http://blog.isming.me/2014/09/26/git-rebase-merge/](http://blog.isming.me/2014/09/26/git-rebase-merge/)
++ [http://blog.isming.me/2014/09/26/git-rebase-merge/](http://blog.isming.me/2014/09/26/git-rebase-merge/)
