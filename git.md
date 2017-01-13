@@ -40,4 +40,3 @@ FETCH_HEAD指的是: 某个branch在服务器上的最新状态'。 每一个执
 ### 参考资料
 + [http://www.cnblogs.com/xueweihan/p/5743327.html](http://www.cnblogs.com/xueweihan/p/5743327.html)
 + [http://blog.isming.me/2014/09/26/git-rebase-merge/](http://blog.isming.me/2014/09/26/git-rebase-merge/)
-+ [http://blog.isming.me/2014/09/26/git-rebase-merge/](http://blog.isming.me/2014/09/26/git-rebase-merge/)
