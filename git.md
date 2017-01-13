@@ -25,6 +25,7 @@ FETCH_HEAD指的是: 某个branch在服务器上的最新状态'。 每一个执
 
 + 如果没有显式的指定远程分支, 则远程分支的master将作为默认的FETCH_HEAD
 + 如果指定了远程分支, 就将这个远程分支作为FETCH_HEAD
+
 ### 4、git fetch origin branch1:branch2
 + 首先执行上面的fetch操作
 + 使用远程branch1分支在本地创建branch2(但不会切换到该分支), 如果本地不存在branch2分支, 则会自动创建一个新的branch2分支, 如果本地存在branch2分支, 并且是`fast forward', 则自动合并两个分支, 否则, 会阻止以上操作
