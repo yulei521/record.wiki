@@ -1,1 +1,1 @@
-Welcome to the knowledge-point wiki!
+知识点笔记。
