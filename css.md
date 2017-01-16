@@ -41,8 +41,8 @@
 (参考地址：[http://www.cnblogs.com/dolphinX/p/3236686.html](http://www.cnblogs.com/dolphinX/p/3236686.html))
 + 可能的值
   
-  normal       默认，设置合理的行间距                       
-  number       设置数字，此数字会与当前的字体尺寸相乘来设置行间距。相当于倍数                             
-  length       设置固定的行间距                                                
-   %            基于当前字体尺寸的百分比行间距                                
-  inherit      规定应该从父元素继承line-height属性的值                           
+  normal-----默认，设置合理的行间距                       
+  number-----设置数字，此数字会与当前的字体尺寸相乘来设置行间距。相当于倍数                             
+  length-----设置固定的行间距                                                
+   %---------基于当前字体尺寸的百分比行间距                                
+  inherit----规定应该从父元素继承line-height属性的值                           
