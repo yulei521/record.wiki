@@ -39,10 +39,12 @@
 ```    
 上例p得到的是10px*150%=15px的行高      
 (参考地址：[http://www.cnblogs.com/dolphinX/p/3236686.html](http://www.cnblogs.com/dolphinX/p/3236686.html))
-+ 可能的值
-  
++ 可能的值                                
   normal-----默认，设置合理的行间距                       
   number-----设置数字，此数字会与当前的字体尺寸相乘来设置行间距。相当于倍数                             
   length-----设置固定的行间距                                                
    %---------基于当前字体尺寸的百分比行间距                                
-  inherit----规定应该从父元素继承line-height属性的值                           
+  inherit----规定应该从父元素继承line-height属性的值                                 
++ padding的大小对line-height没有影响，padding影响的是内容区
+### 7.float
++ 运用float+width实现多列布局(*注意*行之间要使用clear清除浮动，避免多行出错)。
