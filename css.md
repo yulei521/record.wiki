@@ -27,4 +27,16 @@
 
 ### 5.多个元素，有float，div，span，如何垂直居中？
 可以对多个元素的父元素使用绝对定位，然后垂直居中。（具体例子还没有试过）
- 
+
+### 6.line-height
++ line-height设置行高，是一个可以继承的值，不是直接继承，而是计算出来的line-height，如果父元素的line-height有单位(px、%)，那么继承的值则是换算后的一个具体的px级别的值：
+```bash     
+<div style="border:dashed 1px #0e0;line-height:150%;font-size:10px;">
+    <p style="font-size:30px;">
+         1232<br/>
+    </p>
+</div>
+```    
+上例p得到的是10px*150%=15px的行高      
+(参考地址：[http://www.cnblogs.com/dolphinX/p/3236686.html](http://www.cnblogs.com/dolphinX/p/3236686.html))
++ 
