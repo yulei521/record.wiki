@@ -17,3 +17,9 @@ sudo make install
 sudo apt-get install npm
 #### 3.利用npm安装hexo
 sudo npm install --unsafe-perm --verbose -g hexo
+#### 4.安装Remarkable编辑器
+Remarkable编辑器支持在ubantu下编辑markdown文件
++ 4.1 下载安装包 http://remarkableapp.github.io/linux/download.html
+  安装： dpkg -i remarkable_1.62_all.deb
++ 4.2 补上依赖项：sudo apt-get install -f
++ 4.3 运行：remarkable &
