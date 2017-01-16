@@ -1,6 +1,6 @@
 安装hexo需要首先安装node与npm，具体如下：
 #### 1.安装node
-最好从官网直接下载源码(https://nodejs.org/en/download/)，然后使用
+最好从官网直接下载源码([https://nodejs.org/en/download/](https://nodejs.org/en/download/))，然后使用
 
 ./configure 
 
