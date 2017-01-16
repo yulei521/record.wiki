@@ -46,5 +46,6 @@
    %---------基于当前字体尺寸的百分比行间距                                
   inherit----规定应该从父元素继承line-height属性的值                                 
 + padding的大小对line-height没有影响，padding影响的是内容区
+
 ### 7.float
-+ 运用float+width实现多列布局(*注意*行之间要使用clear清除浮动，避免多行出错)。
++ 运用float+width实现多列布局(*注意:行之间要使用clear清除浮动，避免多行出错*)。
