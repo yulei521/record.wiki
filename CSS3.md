@@ -29,7 +29,8 @@ box-sizing属性允许您以特定的方式定义匹配某个区域的特定元�
     </tr>
 </table>
 ### 3.@media
-使用@media查询，可以针对不同的媒体类型定义不同的样式：**@media screen(mediatype) and(not|only) (max-width: 300px){ 这里是样式}**
+使用@media查询，可以针对不同的媒体类型定义不同的样式：                                                             
+**@media screen(mediatype) and(not|only) (max-width: 300px){ 这里是样式}**
 
 媒体类型(mediatype)
 <table>
