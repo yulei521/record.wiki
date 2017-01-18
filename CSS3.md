@@ -9,7 +9,7 @@
 
 参考地址：[http://www.daqianduan.com/3737.html](http://www.daqianduan.com/3737.html)
 ### 2.box-sizing
-box-sizing属性允许您以特定的方式定义匹配某个区域的特定元素。
+box-sizing属性允许您以特定的方式定义匹配某个区域的特定元素，Firefox支持替代的-moz-box-sizing。
 <table>
     <tr>
         <th>值</th>
