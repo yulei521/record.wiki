@@ -23,4 +23,8 @@ box-sizing属性允许您以特定的方式定义匹配某个区域的特定元�
         <td>border-box</td>
         <td>元素设定的宽度和高度决定了元素的边框盒；通过从设定宽度和高度中分别减去边框和内边距才能得到内容的宽度和高度</td>
     </tr>
+    <tr>
+        <td>inherit</td>
+        <td>规定应从父元素继承box-sizing</td>
+    </tr>
 </table>
