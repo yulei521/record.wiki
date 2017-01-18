@@ -40,3 +40,6 @@
 + 运用float+width实现多列布局(*注意:行之间要使用clear清除浮动，避免多行出错*)。
 + 子元素使用float定位，父元素使用overflow:hidden来包含子元素
 + float定位时，比如float:left,相对内容区不会占据padding
+
+### 7.background-color
++ 
