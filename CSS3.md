@@ -11,10 +11,10 @@
 ### 2.box-sizing
 box-sizing属性允许您以特定的方式定义匹配某个区域的特定元素。
 <table>
-    <th>
+    <tr>
         <td>值</td>
         <td>描述</td>
-    </th>
+    </tr>
     <tr>
         <td>content-box</td>
         <td>高度和宽度分别应用到元素的内容框；在宽度和高度之外绘制元素的内边距和边距</td>
