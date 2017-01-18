@@ -7,6 +7,8 @@
 
 ### 3.img src属性是否加"/"的问题
 比如"/cp/a.png"和"cp/a.png"有什么区别！？
-+ "/cp/a.png"指相对路径，cp前的"/"会获取当前路径(比如www.xx.com)，然后组合成一个完整的路径(www.xx.com/cp/a.png)去定位资源
++ "/cp/a.png"指相对路径，cp前的"/"会获取当前路径(比如www.xx.com)，然后组合成一个完整的路径(就是www.xx.com/cp/a.png)去定位资源
 + "cp/a.png"是指绝对路径，直接上cp/a.png去定位资源
 + href链接是否加"/"是同样的区别
+
+参考地址：[http://www.cnblogs.com/jiechn/p/3989009.html](http://www.cnblogs.com/jiechn/p/3989009.html)
