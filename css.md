@@ -14,21 +14,10 @@
 ### 3.position绝对定位会改变元素的大小
 对元素使用绝对定位时，会改变元素的大小，主要还是对于块元素；此时如果想要块元素填充满父元素，设置宽度100%，高度100%即可。
 
-### 4.nth-child 常见用法
-首先说明，所有的主流浏览器都支持nth-child用法，除了IE8。nth-child默认从1开始，即nth-child(1)
-
-* :nth-child(2)  表示选取第几个标签
-* :nth-child(n+2)  表示选取大于等于2的标签
-* :nth-child(-n+2) 表示选取小于等于2的标签
-* :nth-child(2n)   表示选取偶数标签，或者even
-* :nth-child(2n-1) 表示选取奇数标签，或者odd
-
-参考地址：[http://www.daqianduan.com/3737.html](http://www.daqianduan.com/3737.html)
-
-### 5.多个元素，有float，div，span，如何垂直居中？
+### 4.多个元素，有float，div，span，如何垂直居中？
 可以对多个元素的父元素使用绝对定位，然后垂直居中。（具体例子还没有试过）
 
-### 6.line-height
+### 5.line-height
 + line-height 属性设置行间的距离（行高）,是一个可以继承的值，不是直接继承，而是计算出来的line-height，如果父元素的line-height有单位(px、%)，那么继承的值则是换算后的一个具体的px级别的值：
 ```bash     
 <div style="border:dashed 1px #0e0;line-height:150%;font-size:10px;">
@@ -47,6 +36,7 @@
   inherit----规定应该从父元素继承line-height属性的值                                 
 + padding的大小对line-height没有影响，padding影响的是内容区
 
-### 7.float
+### 6.float
 + 运用float+width实现多列布局(*注意:行之间要使用clear清除浮动，避免多行出错*)。
-+ 
++ 子元素使用float定位，父元素使用overflow:hidden来包含子元素
++ float定位时，比如float:left,相对内容区不会占据padding
