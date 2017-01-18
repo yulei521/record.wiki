@@ -12,8 +12,8 @@
 box-sizing属性允许您以特定的方式定义匹配某个区域的特定元素。
 <table>
     <tr>
-        <td>值</td>
-        <td>描述</td>
+        <th>值</th>
+        <th>描述</th>
     </tr>
     <tr>
         <td>content-box</td>
