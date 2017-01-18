@@ -45,7 +45,52 @@
 + background-color属性为元素设置背景色，会填充元素的内容、内边距和边框区域，扩展到元素边框的外边界(但是不包括外边距)；如果边框有透明部分会透过这些透明部分显示背景色。
 
 ### 8.vertical-align
-vertical-align属性设置元素的垂直对齐方式，图片和文字一起用时可以对图片使用vertical-align:middle，从而达到对齐效果。
-[参考](http://www.w3school.com.cn/cssref/pr_pos_vertical-align.asp)
++ vertical-align属性设置元素的垂直对齐方式，图片和文字一起用时可以对图片使用vertical-align:middle，从而达到对齐效果。
+<table>
+    <tr>
+        <td>值</td>
+        <td>描述</td>
+    </tr>
+    <tr>
+        <td>baseline</td>
+        <td>默认，元素放置在父元素的基线上</td>
+    </tr>
+    <tr>
+        <td>sub</td>
+        <td>垂直对齐文本的下标</td>
+    </tr>
+    <tr>
+        <td>super</td>
+        <td>垂直对齐文本的上标</td>
+    </tr>
+    <tr>
+        <td>top</td>
+        <td>把元素的顶端与行中最高元素的顶端对齐</td>
+    </tr>
+    <tr>
+        <td>text-top</td>
+        <td>把元素的顶端与父元素字体的顶端对齐</td>
+    </tr>
+    <tr>
+        <td>bottom</td>
+        <td>把元素的顶端与行中最低的元素的顶端对齐。</td>
+    </tr>
+    <tr>
+        <td>text-bottom</td>
+        <td>把元素的底端与父元素字体的底端对齐。</td>
+    </tr>
+    <tr>
+        <td>length</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>%</td>
+        <td>使用 "line-height" 属性的百分比值来排列此元素。允许使用负值。</td>
+    </tr>
+    <tr>
+        <td>inherit</td>
+        <td>规定应该从父元素继承 vertical-align 属性的值。</td>
+    </tr>
+</table>
 
 ### 9.
