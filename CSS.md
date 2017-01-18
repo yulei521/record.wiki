@@ -46,3 +46,4 @@
 
 ### 8.vertical-align
 vertical-align属性设置元素的垂直对齐方式，图片和文字一起用时可以对图片使用vertical-align:middle，从而达到对齐效果。
+[参考](http://www.w3school.com.cn/cssref/pr_pos_vertical-align.asp)
