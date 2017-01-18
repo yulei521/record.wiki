@@ -1,3 +1,8 @@
+### 0.哪些属性可以继承
+css默认会继承的属性主要有：
++ a.文本相关的属性：color、font-family、font-size、font-style、font-weight、letter-spacing、line-height、text-align、text-indent、text-transform、word-spacing
++ b.列表相关的属性：list-style-image、list-style-position、list-style-type、list-style
+
 ### 1.行内块与文字
 如果一个行内块即inline-block的形式，后面是一行文字，最常见的是图片+文字的形式；
 如果想要使得块与文字垂直对齐，可以让块元素使用vertical-align:middle,行内元素line-height等于height。
