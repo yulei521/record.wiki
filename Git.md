@@ -2,7 +2,9 @@
 git clone 地址(github项目地址)，从远程服务器获取代码，origin(默认的)就是远程服务器(remote)的一个名字
 ### commit -id
 在每次本地工作完成后，都会做一个git commit操作来保存当前工作到本地的repo(仓库)，此时会产生一个commit -id，这是唯一标识一个版本的序列号。在使用git push后，这个序列号还会同步到远程repo。
-
+### git commit -am 与git commit -m区别
++ git commit -m 提交
++ git commit -am 将add和commit合并为一步(add 即 git add 增加当前子目录下所有更改过的文件至index)
 ### rebase和merge区别
 都是可以合并分支，merge是合并的意思，rebase是复位基底的意思，merge操作相比rebase操作会生成一个新的节点。[图](http://blog.isming.me/2014/09/26/git-rebase-merge/)
 + 使用merge命令合并分支，解决完冲突后，执行git add \. 和git commit -m'fix conflict'。这时候会产生一个commit(只有在解决完冲突才会自动产生一个commit，如果想在没有冲突的情况下也自动生成一个commit，记录此次合并可以用：git merge --no-ff)
