@@ -28,3 +28,53 @@ box-sizing属性允许您以特定的方式定义匹配某个区域的特定元�
         <td>规定应从父元素继承box-sizing</td>
     </tr>
 </table>
+### 3.@media
+使用@media查询，可以针对不同的媒体类型定义不同的样式：**@media screen(mediatype) and(not|only) (max-width: 300px){ 这里是样式}**
+
+媒体类型(mediatype)
+<table>
+    <tr>
+        <td>值</td>
+        <td>描述</td>
+    </tr>
+     <tr>
+        <td>all</td>
+        <td>用于所有设备</td>
+    </tr>
+     <tr>
+        <td>print</td>
+        <td>用于打印机和打印预览</td>
+    </tr>
+     <tr>
+        <td>screen</td>
+        <td>用于电脑屏幕，平板电脑，只能手机</td>
+    </tr>
+     <tr>
+        <td>speech</td>
+        <td>应用于屏幕阅读器等发声设备</td>
+    </tr>
+</table>
+
+媒体功能
+<table>
+    <tr>
+        <td>值</td>
+        <td>描述</td>
+    </tr>
+     <tr>
+        <td>max-height</td>
+        <td>定义输出设备中的页面最大可见区域高度</td>
+    </tr>
+     <tr>
+        <td>max-width</td>
+        <td>定义输出设备中的页面最大可见区域宽度</td>
+    </tr>
+     <tr>
+        <td>min-height</td>
+        <td>定义输出设备的页面最小可见区域高度</td>
+    </tr>
+     <tr>
+        <td>min-width</td>
+        <td>定义输出设备的页面最小可见区域宽度</td>
+    </tr>
+</table>
