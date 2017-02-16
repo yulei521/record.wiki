@@ -51,7 +51,7 @@ css默认会继承的属性主要有：
 + background-color属性为元素设置背景色，会填充元素的内容、内边距和边框区域，扩展到元素边框的外边界(但是不包括外边距)；如果边框有透明部分会透过这些透明部分显示背景色。
 
 ### 8.vertical-align
-+ vertical-align属性设置元素的垂直对齐方式，图片和文字一起用时可以对图片使用vertical-align:middle，从而达到对齐效果。
++ vertical-align属性设置**行内元素**的垂直对齐方式，图片和文字一起用时可以对图片使用vertical-align:middle，从而达到对齐效果。
 <table>
     <tr>
         <td>值</td>
