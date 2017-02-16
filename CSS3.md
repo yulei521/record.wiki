@@ -86,3 +86,7 @@ box-sizing属性允许您以特定的方式定义匹配某个区域的特定元�
 ### 4.background-size
 + background-size 规定背景图片的尺寸，如果background-repeat:repeat，那么可能设置多个背景图片尺寸
 + background-size length(两个值:高度 宽度)|percentage(百分比:高度 宽度)|cover(扩展背景图到全部背景区域)|contain(把背景图像扩展至最大尺寸，以使其宽度和高度完全适应内容区域);
+
+### 5.::before、:before区别
++ :是在css2之前已有的伪元素，::是css3中伪元素表示法，在css3中:表示伪类
++ ::before表示的行内元素，相当于span，只有设置成块元素才能使用width跟height
