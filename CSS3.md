@@ -31,7 +31,8 @@ box-sizing属性允许您以特定的方式定义匹配某个区域的特定元�
 ### 3.@media
 使用@media查询，可以针对不同的媒体类型定义不同的样式：                                                             
 **@media screen(mediatype) and(not|only) (max-width: 300px){ 这里是样式}**
-+ max-width表示当文档宽度小于300像素时样式有效
++ max-width表示当文档宽度不大于300像素时样式有效，多个max-width时最大宽度那个有效，即多个样式只用一个
++ min-width表示当文档宽度不小于XX像素时有效，多个min-width时会随着min-width值不同应用不同样式；
 + 多个max-width时只有一个生效，最后声明的那个会覆盖之前声明的
 + 多个min-width时会根据不同宽度显示不同样式
 
