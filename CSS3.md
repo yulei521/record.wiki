@@ -90,3 +90,17 @@ box-sizing属性允许您以特定的方式定义匹配某个区域的特定元�
 ### 5.::before、:before区别
 + :是在css2之前已有的伪元素，::是css3中伪元素表示法，在css3中:表示伪类
 + ::before表示的行内元素，相当于span，只有设置成块元素才能使用width跟height
+
+### 6.长方形下紧贴着小三角
+如[作业5](https://yulei521.github.io/qunar-homework/task5/)中所示，右边长方形下面的三角形border宽度时长方形一半，如果长方形宽度100px，那么三角形border宽度50px；
+
+```bash    
+
+border: 50px solid transparent;
+border-top: 20px solid red;
+content: "";
+position: absolute;
+top: 100%;
+```
+
+因为三角形宽度是有2倍的border组成的，所以要想跟长方形一样长，需要长度的一半。
