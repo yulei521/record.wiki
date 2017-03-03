@@ -12,3 +12,7 @@
 + href链接是否加"/"是同样的区别
 
 参考地址：[http://www.cnblogs.com/jiechn/p/3989009.html](http://www.cnblogs.com/jiechn/p/3989009.html)
+### 4.src与href
++ src表示来源地址，在img、script元素上。src的内容，是页面必不可少的一部分，是引入。
++ href表示超文本引用，在link和a元素上使用。href的内容，是与该页面有关联，是引用。
+
