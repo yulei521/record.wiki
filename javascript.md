@@ -5,7 +5,13 @@ innerHTML插入只可以是字符串，不能插入标签，可以把标签转�
 
 ```      
 "<span class='red'>hello word2017/3/3</span>"
-```         
+```          
+对于字符串中双引号，可以加"\"
+
+```     
+"<span class=\"class\">1213</span>"
+```      
+  
 
 ### 3.序列化与非序列化
 + JSON.parse 将字符串变成对象
