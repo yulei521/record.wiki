@@ -1,2 +1,8 @@
 ### 1.空数组与length
 对数组来讲，当数组不为空时，可以使用length判断数组长度；但是当数组为空时，使用length时会出现错误，这时是不存在length属性的。
+### 2.innerHTML插入
+innerHTML插入只可以是字符串，不能插入标签，可以把标签转换为字符串，比如：
+
+```      
+"<span class='red'>hello word2017/3/3</span>"
+```       
