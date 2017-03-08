@@ -104,3 +104,6 @@ top: 100%;
 ```
 
 因为三角形宽度是有2倍的border组成的，所以要想跟长方形一样长，需要长度的一半。
+### 7.多个图形制作地址
++ 梯形、平行四边形、三角形、菱形，[http://www.manongjc.com/article/86.html](http://www.manongjc.com/article/86.html),[http://www.w3cplus.com/css/css-simple-shapes-cheat-sheet](http://www.w3cplus.com/css/css-simple-shapes-cheat-sheet)
++ html5+css3实现图片斜角切成直角梯形显示的源代码，[http://www.cuplayer.com/player/PlayerCode/Html5/2014/1008/1605.html](http://www.cuplayer.com/player/PlayerCode/Html5/2014/1008/1605.html)
