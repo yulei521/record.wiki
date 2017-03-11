@@ -110,4 +110,5 @@ top: 100%;
 
 ### 8.transform:scale(x,y)
 + 对元素在水平、垂直方向进行缩放，目标元素必须是块，可以是scale(x,y)或者scale(0.9)表示x、y值一样，0.9表示缩小90%；
-+ 如果目标元素有margin，那么在进行scale计算时会把margin包括在内一起缩放相应比例，padding也同样
++ 如果目标元素有margin，那么在进行scale计算时会把margin包括在内一起缩放相应比例，padding也同样；
++ 对于使用scale缩放的块元素可以使用display:inline-block变成行内块元素，然后使用text-align:center水平居中；
