@@ -109,4 +109,5 @@ top: 100%;
 + html5+css3实现图片斜角切成直角梯形显示的源代码，[http://www.cuplayer.com/player/PlayerCode/Html5/2014/1008/1605.html](http://www.cuplayer.com/player/PlayerCode/Html5/2014/1008/1605.html)
 
 ### 8.transform:scale(x,y)
-对元素在水平、垂直方向进行缩放，目标元素必须是块，可以是scale(x,y)或者scale(0.9)表示x、y值一样。
++ 对元素在水平、垂直方向进行缩放，目标元素必须是块，可以是scale(x,y)或者scale(0.9)表示x、y值一样，0.9表示缩小90%；
++ 如果目标元素有margin，那么在进行scale计算时会把margin包括在内一起缩放相应比例，padding也同样
