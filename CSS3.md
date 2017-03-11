@@ -107,3 +107,6 @@ top: 100%;
 ### 7.多个图形制作地址
 + 梯形、平行四边形、三角形、菱形，[http://www.manongjc.com/article/86.html](http://www.manongjc.com/article/86.html),[http://www.w3cplus.com/css/css-simple-shapes-cheat-sheet](http://www.w3cplus.com/css/css-simple-shapes-cheat-sheet)
 + html5+css3实现图片斜角切成直角梯形显示的源代码，[http://www.cuplayer.com/player/PlayerCode/Html5/2014/1008/1605.html](http://www.cuplayer.com/player/PlayerCode/Html5/2014/1008/1605.html)
+
+### 8.transform:scale(x,y)
+对元素在水平、垂直方向进行缩放，目标元素必须是块，可以是scale(x,y)或者scale(0.9)表示x、y值一样。
