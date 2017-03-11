@@ -19,7 +19,8 @@ css默认会继承的属性主要有：
 ### 3.position
 + 对元素使用绝对定位时，会改变元素的大小，主要还是对于块元素；此时如果想要块元素填充满父元素，设置宽度100%，高度100%即可。
 + position:absolute定位(top、left)从border开始定位，即使在padding值不为零的情况下。
-+ position:absolute相对relative定位时，relative元素默认高度是0，因为absolute脱离了文档流
++ position:absolute相对relative定位时，relative元素默认高度是0，因为absolute脱离了文档流；
++ position:absolute可以代替overflow:hidden来包含float:left元素；
 
 ### 4.多个元素，有float，div，span，如何垂直居中？
 可以对多个元素的父元素使用绝对定位，然后垂直居中。（具体例子还没有试过）
