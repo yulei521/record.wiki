@@ -18,3 +18,6 @@
 
 参考地址[https://zhidao.baidu.com/question/583316301.html](https://zhidao.baidu.com/question/583316301.html)
 
+### 5.div包含img时
+div内包含img图片，如果div没有设定宽度高度，那么div实际的高宽会比img大一些。
+
