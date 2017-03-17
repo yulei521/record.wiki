@@ -16,3 +16,6 @@ innerHTML插入只可以是字符串，不能插入标签，可以把标签转�
 ### 3.序列化与非序列化
 + JSON.parse 将字符串变成对象
 + JSON.stringify 将对象变成字符串
+
+### 4.浏览器滚筒条垂直滚动
+火狐跟浏览器对于document.documentElement.scrollTop都支持，但是无论滚筒条在什么位置，返回值都是0，可以使用document.body.scrollTop替代，或者window.pageYoffset。
