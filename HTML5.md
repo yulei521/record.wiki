@@ -8,7 +8,8 @@
         minimum-scale = float_value,
         maximum-scale = float_value,
         user-scalable = [yes | no],
-        target-densitydpi = [dpi_value | device-dpi | high-dpi | medium-dpi | low-dpi]
+        target-densitydpi = [dpi_value | device-dpi | 
+high-dpi | medium-dpi | low-dpi]
     "
 ```    
 
@@ -21,5 +22,6 @@
 
 例子：
 ```     
-<meta name="viewport" content="width=device-width,user-scalable=no" />  (设置屏幕宽度为设备宽度，禁止用户手动缩放)
+<meta name="viewport" content="width=device-width,user-scalable=no" />  
+(设置屏幕宽度为设备宽度，禁止用户手动缩放)
 ```    
