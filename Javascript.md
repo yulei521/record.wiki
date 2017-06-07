@@ -19,6 +19,3 @@ innerHTML插入只可以是字符串，不能插入标签，可以把标签转�
 
 ### 4.浏览器滚筒条垂直滚动
 火狐跟浏览器对于document.documentElement.scrollTop都支持，但是无论滚筒条在什么位置，返回值都是0，可以使用document.body.scrollTop替代，或者window.pageYoffset。
-
-### 5.Date.parse()函数
-Date.parse()中必须传递时间字符串参数，并且日期格式可以使用“/”或“-”作为分割符，但是使用“-”分隔符时，比如是“7-6-2008”这种格式时，在IE中可以正常解析，但是在ff中总是返回NaN，可以使用“/”来替代，replace(/\-/g, "/")。
