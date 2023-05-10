@@ -119,3 +119,6 @@ box-shadow: h-shadow v-shadow blur spread color inset;
 ```              
 + box-shadow是给有具体高度、宽度的元素添加阴影，对于块元素如果没有宽度，添加阴影失败
 + 元素有了具体高度、宽度后，添加阴影是在现有的基础上扩展宽度、高度，所以父元素使用overflow:hidden时会把阴影隐藏，因为大于现有的高度
+### 10.flex
+
+### 11.grid
