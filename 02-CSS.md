@@ -133,6 +133,7 @@ box-sizing属性允许您以特定的方式定义匹配某个区域的特定元�
         <td>规定应从父元素继承box-sizing</td>
     </tr>
 </table>
+
 ### 3.@media
 使用@media查询，可以针对不同的媒体类型定义不同的样式：                                                             
 **@media screen(mediatype) and(not|only) (max-width: 300px){ 这里是样式}**
@@ -188,6 +189,7 @@ box-sizing属性允许您以特定的方式定义匹配某个区域的特定元�
         <td>定义输出设备的页面最小可见区域宽度</td>
     </tr>
 </table>
+
 ### 4.background-size
 + background-size 规定背景图片的尺寸，如果background-repeat:repeat，那么可能设置多个背景图片尺寸
 + background-size length(两个值:高度 宽度)|percentage(百分比:高度 宽度)|cover(扩展背景图到全部背景区域)|contain(把背景图像扩展至最大尺寸，以使其宽度和高度完全适应内容区域);
